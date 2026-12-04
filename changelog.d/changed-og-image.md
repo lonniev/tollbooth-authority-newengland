@@ -1,0 +1,1 @@
+- A 1200×630 social-preview image, `assets/og-image.png`: a lantern, a framed coastline chart, a cash box and a window onto a New England steeple, under the headline "As local as the protocol allows." Upload it by hand in repo Settings → Social preview.
